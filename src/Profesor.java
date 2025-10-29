@@ -9,6 +9,9 @@ public class Profesor {
         this.anyoincorporacion = anyoincorporacion;
     }
 
+    public Profesor() {
+    }
+
     public Profesor(String nombre, int anyoincorporacion) {
         this.nombre = nombre;
         this.modulo = "programacion";
@@ -24,7 +27,7 @@ public class Profesor {
     }
 
     public int getAnyoincorporacion() {
-        return 2025 - anyoincorporacion ;
+        return 2025 - this.anyoincorporacion ;
     }
 
     public void setAnyoincorporacion(int anyoincorporacion) {
@@ -41,8 +44,8 @@ public class Profesor {
 
     @Override
     public String toString() {
-        return nombre+ ", profesor de "
-                 + modulo ;
+        return this.nombre+ ", profesor de "
+                 + this.modulo ;
     }
 }
 
