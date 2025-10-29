@@ -1,4 +1,5 @@
 void main() {
-    Alumno pepito = new Alumno("pepito", "perez", 4, 6, 8);
-    System.out.println(pepito);
+Profesor PRafa = new Profesor("Rafa",2020, "programacion");
+    System.out.println(PRafa);
+    System.out.println(PRafa.getAnyoincorporacion());
 }
